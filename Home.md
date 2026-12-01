@@ -2,12 +2,9 @@
 
 ECE 287 - Digital System Design
 
-Collin Hughes and Nolan DesRosiers
-
 Miami University | Fall 2026
 
-Developed by Collin Hughes and Nolan [Last Name]
-
+Developed by Collin Hughes and Nolan DesRosiers
 Instructor: Dr. Peter Jamieson
 
 ## Project Overview
