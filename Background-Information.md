@@ -15,6 +15,23 @@ Understanding the following technical concepts provides the foundation for under
 
 These concepts work together to allow the DE1-SoC FPGA to process keyboard inputs, update game logic, and generate the graphics needed to display a playable two-player hockey game.
 
-<img width="961" height="1280" alt="IMG_2733" src="https://github.com/user-attachments/assets/b05a146a-950d-464d-a7cd-19a5ad65e760" />
+**Dark Blue:** Power Supply
+
+
+**Orange:** USB-Blaster 2
+
+
+**Purple:** PS2
+
+
+**Green:** VGA Port
+
+
+**Light Blue**: Key0
+
+
+
+<img width="961" height="1280" alt="IMG_2733 (1)" src="https://github.com/user-attachments/assets/726022b2-c33b-4d39-8002-77065ebf4b60" />
+
 
 
