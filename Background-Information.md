@@ -1,6 +1,5 @@
 
 # Page 2: Background Information
-
 Understanding the following technical concepts provides the foundation for understanding how Package Hockey was designed and implemented. These concepts relate to the hardware, programming language, display system, and game logic used in our project.
 
 | **Topic** | **What to Explain** |
@@ -15,3 +14,6 @@ Understanding the following technical concepts provides the foundation for under
 | **Combinational Logic** | Combinational logic produces outputs based on current input values without storing previous states. In our project, it is used for graphics rendering, collision detection, boundary checking, and determining the colors displayed at each pixel. |
 
 These concepts work together to allow the DE1-SoC FPGA to process keyboard inputs, update game logic, and generate the graphics needed to display a playable two-player hockey game.
+
+<img width="240" height="320" alt="IMG_2733" src="https://github.com/user-attachments/assets/81c35918-3c1a-4924-b60b-c4be3e5911f5" />
+
