@@ -31,7 +31,7 @@ These concepts work together to allow the DE1-SoC FPGA to process keyboard input
 
 
 
-<img width="961" height="1280" alt="IMG_2733 (1)" src="https://github.com/user-attachments/assets/726022b2-c33b-4d39-8002-77065ebf4b60" />
+<img width="961" height="1250" alt="IMG_2733 (1)" src="https://github.com/user-attachments/assets/726022b2-c33b-4d39-8002-77065ebf4b60" />
 
 
 
