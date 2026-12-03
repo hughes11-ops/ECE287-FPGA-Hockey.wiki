@@ -336,6 +336,11 @@ These outputs are connected to the other modules through `hockey_top.v`.
 
 Using a state machine keeps game progression organized and ensures that regulation, overtime, and game-ending conditions are handled consistently.
 
+
+
+<img width="1072" height="505" alt="Screenshot 2026-12-02 211434" src="https://github.com/user-attachments/assets/0199f5cd-9ead-43a7-a585-ef3403d3f052" width="500">
+
+
 ## 4.10 Top-Level Integration
 
 The `Hockey_Top` module, located in `hockey_top.v`, connects all the individual Verilog modules together.
