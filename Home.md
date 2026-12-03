@@ -31,8 +31,9 @@ to create a functional multiplayer video game.
 5. [Testing and Results](Testing-and-Results)
 6. [Setup and User Guide](Setup-and-User-Guide)
 7. [Project Demonstration](Project-Demonstration)
-8. [Conclusion](Conclusion)
-9. [References](References)
+8. [Images](Images)
+9. [Conclusion](Conclusion)
+10. [References](References)
 
 ## Source Code
 
