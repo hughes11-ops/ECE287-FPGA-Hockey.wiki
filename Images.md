@@ -105,7 +105,7 @@
 
 ---
 
-## Figure 10: Overtime
+## Figure 9: Overtime
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/5cd215d2-898f-4155-8bdb-4c1ed3344377" width="650" alt="Overtime gameplay">
@@ -117,7 +117,7 @@
 
 ---
 
-## Figure 11: Winner Screen
+## Figure 10: Winner Screen
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/45eb1014-00cc-4dfe-8252-f3f79f1b6743" width="650" alt="Game winner screen">
@@ -129,7 +129,7 @@
 
 ---
 
-## Figure 12: Quartus Compilation Results
+## Figure 11: Quartus Compilation Results
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/f5b656b1-ec11-4bf3-9161-0d438b500cb9" width="750" alt="Quartus Prime compilation results">
