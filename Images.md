@@ -36,8 +36,10 @@
 
 ## Figure 3: Game FSM Diagram
 
+
 <p align="center">
-  <img src="PASTE_IMAGE_URL_HERE" width="750">
+  
+<img src="https://github.com/user-attachments/assets/921f6726-20c2-4177-9c95-67f9a7690caa" width="750">
 </p>
 
 <p align="center">
@@ -46,36 +48,41 @@
 
 ---
 
+
 ## Figure 4: Keyboard Controls
 
 <p align="center">
-  <img src="PASTE_IMAGE_URL_HERE" width="650">
+  <img src="https://github.com/user-attachments/assets/92171094-74a5-4fbf-98a1-71095b2c6ae4" width="650" alt="Keyboard controls for Package Hockey">
 </p>
 
 <p align="center">
-  <b>Figure 4:</b> Keyboard layout showing the movement and shooting controls for both players.
+  <b>Figure 4:</b> Keyboard layout showing the movement and shooting controls for both players. Red uses WASD to move and Space to shoot, while Blue uses the arrow keys to move and Enter to shoot.
 </p>
 
+
 ---
+
 
 ## Figure 5: Quartus Compilation Results
 
 <p align="center">
-  <img src="PASTE_IMAGE_URL_HERE" width="750">
+  <img src="https://github.com/user-attachments/assets/f5b656b1-ec11-4bf3-9161-0d438b500cb9" width="750" alt="Quartus Prime compilation results">
 </p>
 
 <p align="center">
-  <b>Figure 5:</b> Quartus Prime Flow Summary showing the FPGA resource utilization.
+  <b>Figure 5:</b> Quartus Prime Flow Summary showing the FPGA resource utilization for the Package Hockey project.
 </p>
+
 
 ---
 
 ## Figure 6: Final Game Display
 
 <p align="center">
-  <img src="PASTE_IMAGE_URL_HERE" width="650">
+  <img src="https://github.com/user-attachments/assets/8853ea98-8074-411b-b1bb-62e504c3dff0" width="550">
 </p>
 
 <p align="center">
   <b>Figure 6:</b> Final game display showing the rink, players, puck, and scoreboard.
 </p>
+
