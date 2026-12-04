@@ -9,6 +9,6 @@
 - [Testing and Results](Testing-and-Results)
 - [Setup and User Guide](Setup-and-User-Guide)
 - [Project Demonstration](Project-Demonstration)
-- [Images](Images)
+- [Project Images](Project Images)
 - [Conclusion](Conclusion)
 - [References](References)
