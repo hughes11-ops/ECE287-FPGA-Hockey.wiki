@@ -1,6 +1,4 @@
 
-# Page 4: Design and Implementation
-
 This section explains how Package Hockey was designed and implemented using Verilog on the DE1-SoC FPGA development board. The game is divided into several modules, with each module responsible for a different part of the system. Together, these modules handle keyboard input, player movement, puck physics, scoring, game timing, and VGA graphics.
 
 
