@@ -16,7 +16,7 @@ The following resources were used for reference and guidance during the developm
 
 ## AI Assistance Disclosure
 
-OpenAI ChatGPT was used as a development assistance tool throughout this project. Assistance included revising portions of Verilog code, troubleshooting compilation errors, explaining digital design concepts, developing collision logic, and building Wiki page.
+OpenAI ChatGPT was used as a development assistance tool throughout this project. Assistance included revising portions of Verilog code, troubleshooting compilation errors, explaining digital design concepts, developing collision logic, and developing the project Wiki.
 
 The project team integrated the modules, programmed the FPGA, performed hardware testing, and iteratively refined the design based on observed results.
 
