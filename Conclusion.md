@@ -9,3 +9,10 @@ The completed system provides simultaneous two-player controls, automatic scorin
 Potential future improvements include more advanced puck physics, sound effects, selectable game durations, additional game modes, and improved graphics.
 
 Overall, this project provided practical experience in developing, testing, debugging, and integrating a complete digital system on an FPGA.
+
+
+**Important Warning**
+
+Under **NO** circumstances should all 10 switches (SW0–SW9) be turned ON simultaneously during gameplay.
+
+You have been warned.
