@@ -39,7 +39,7 @@ You have been warned.
 5. [Testing and Results](Testing-and-Results)
 6. [Setup and User Guide](Setup-and-User-Guide)
 7. [Project Demonstration](Project-Demonstration)
-8. [Project Images](Project Images)
+8. [Project Images](Project-Images)
 9. [Conclusion](Conclusion)
 10. [References](References)
 
