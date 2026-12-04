@@ -22,6 +22,14 @@ The objective was to demonstrate how multiple
 independent Verilog modules can operate together
 to create a functional multiplayer video game.
 
+
+**Important Warning**
+
+Under **NO** circumstances should all 10 switches (SW0–SW9) be turned ON simultaneously during gameplay.
+
+You have been warned.
+
+
 ## Table of Contents
 
 1. [Problem Description](Problem-Description)
