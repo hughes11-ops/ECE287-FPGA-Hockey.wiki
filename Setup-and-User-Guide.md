@@ -1,6 +1,4 @@
 
-# Page 6: Setup and User Guide
-
 ## Downloading the Project
 
 To download and run Package Hockey, another student will need a DE1-SoC FPGA board, Quartus Prime, a PS/2 keyboard, and a VGA monitor.
