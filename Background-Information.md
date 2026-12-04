@@ -1,5 +1,3 @@
-
-# Page 2: Background Information
 Understanding the following technical concepts provides the foundation for understanding how Package Hockey was designed and implemented. These concepts relate to the hardware, programming language, display system, and game logic used in our project.
 
 | **Topic** | **What to Explain** |
