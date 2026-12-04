@@ -1,5 +1,3 @@
-# Project Demonstration
-
 The following video demonstrates the completed
 FPGA hockey game operating on physical hardware.
 
