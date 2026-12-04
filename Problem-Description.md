@@ -1,4 +1,3 @@
-## Problem Description
 
 The objective of this project was to design and implement a real-time, two-player hockey video game using digital hardware on the DE1-SoC FPGA development board.
 
