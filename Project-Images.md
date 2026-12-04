@@ -1,6 +1,3 @@
-
-# Project Images
-
 ## Figure 1: Completed Hockey Game
 
 
