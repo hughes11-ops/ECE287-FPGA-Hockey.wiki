@@ -87,7 +87,7 @@
 </p>
 
 <p align="center">
-  <b>Figure 8:</b> Gameplay showing both players, the puck, and the game display.
+  <b>Figure 7:</b> Gameplay showing both players, the puck, and the game display.
 </p>
 
 ---
@@ -100,7 +100,7 @@
 </p>
 
 <p align="center">
-  <b>Figure 9:</b> Game scoreboard displaying the scores for both teams and the remaining game time.
+  <b>Figure 8:</b> Game scoreboard displaying the scores for both teams and the remaining game time.
 </p>
 
 ---
@@ -112,7 +112,7 @@
 </p>
 
 <p align="center">
-  <b>Figure 10:</b> Overtime gameplay showing the sudden-death period that occurs when regulation ends in a tie.
+  <b>Figure 9:</b> Overtime gameplay showing the sudden-death period that occurs when regulation ends in a tie.
 </p>
 
 ---
@@ -124,7 +124,7 @@
 </p>
 
 <p align="center">
-  <b>Figure 11:</b> Game-over screen displaying the winning team after regulation or overtime.
+  <b>Figure 10:</b> Game-over screen displaying the winning team after regulation or overtime.
 </p>
 
 ---
@@ -136,5 +136,5 @@
 </p>
 
 <p align="center">
-  <b>Figure 12:</b> Quartus Prime Flow Summary showing the FPGA resource utilization for the Package Hockey project.
+  <b>Figure 11:</b> Quartus Prime Flow Summary showing the FPGA resource utilization for the Package Hockey project.
 </p>
