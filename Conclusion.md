@@ -1,6 +1,3 @@
-
-# Conclusion
-
 The FPGA hockey game successfully demonstrates the implementation of a real-time multiplayer video game using digital hardware.
 
 Through the development of this project, we combined multiple digital design concepts, including finite state machines, sequential logic, combinational logic, arithmetic operations, counters, and hardware communication protocols.
