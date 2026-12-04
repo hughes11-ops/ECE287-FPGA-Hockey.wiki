@@ -1,6 +1,3 @@
-
-# Page 9: References
-
 ## Technical References
 
 The following resources were used for reference and guidance during the development of Package Hockey.
