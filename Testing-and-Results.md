@@ -1,6 +1,4 @@
 
-# Page 5: Testing and Results
-
 ## Testing Overview
 
 Throughout development, we tested the individual parts of Package Hockey as they were implemented. After integrating the modules, we tested the complete game on the DE1-SoC FPGA to verify that the controls, graphics, puck physics, scoring, and game logic worked together.
